@@ -1,0 +1,5 @@
+x=int(input("enter a number:"))
+print(x)
+print("binary equiletral is:",bin(x))
+print("ouctal equiletral is:",oct(x))
+print("hexadecimal equivalent is:",hex(x))

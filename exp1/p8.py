@@ -1,0 +1,9 @@
+a=20
+b=15
+c=20
+peremter=a+b+c
+s=peremter/2
+area=(s*(s-a)*(s-b)*(s-c))**0.5
+print("peremter",peremter)
+print("area",area)
+print("s",s)

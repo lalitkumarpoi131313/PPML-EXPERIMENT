@@ -1,0 +1,21 @@
+a=float(input("enter a 1st sub marks:-"))
+b=float(input("enter a 2nd sub marks:-"))
+c=float(input("enter a 3rd sub marks:-"))
+d=float(input("enter a 4th sub marks:-"))
+e=float(input("enter a 5th sub marks:-"))
+sum=a+b+c+d+e
+per=(sum/250)*100
+if(per>=90andper<=100)
+print("gread is 0")
+elif(per>=80andper<90>)
+print("gread is e")
+elif(per>=70andper<80>)
+print("gread is a")
+elif(per>=60andper<70>)
+print("gread is b")
+elif(per>=50andper<60>)
+print("gread is c")
+elif(per>=0andper<50>)
+print("gread is f")
+else:
+print("no gread allocated")
